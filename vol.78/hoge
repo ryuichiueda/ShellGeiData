@@ -1,0 +1,1 @@
+awk '{a[$0]} END{for(i in a) for(j in a) if(substr(i,length(i)-1,2)==substr(j,1,2) && i!=j) print i " -> " j}' words
